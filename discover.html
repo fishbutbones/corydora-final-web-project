@@ -27,51 +27,110 @@
   <body>
     <!-- Navbar gets added here -->
     <div id="nav-placeholder"></div>
-
-    <!-- Theme Switch -->
-    <div class="card mx-auto" style="max-width: 150px">
-      <div class="row">
-        <div class="col-sm-9 border-end">
-          <div class="mode-switch">
-            <button
-              title="Use dark mode"
-              id="dark"
-              class="btn btn-sm btn-default text-secondary"
-            >
-              <i class="bi bi-moon"></i>
-            </button>
-            <button
-              title="Use light mode"
-              id="light"
-              class="btn btn-sm btn-default text-secondary"
-            >
-              <i class="bi bi-sun"></i>
-            </button>
-            <button
-              title="Use system preferred mode"
-              id="system"
-              class="btn btn-sm btn-default text-secondary"
-            >
-              <i class="bi bi-display"></i>
-            </button>
+    <div class="container">
+      <!-- Theme Switch -->
+      <div class="card mx-auto" style="max-width: 150px">
+        <div class="row">
+          <div class="col-sm-9 border-end">
+            <div class="mode-switch">
+              <button
+                title="Use dark mode"
+                id="dark"
+                class="btn btn-sm btn-default text-secondary"
+              >
+                <i class="bi bi-moon"></i>
+              </button>
+              <button
+                title="Use light mode"
+                id="light"
+                class="btn btn-sm btn-default text-secondary"
+              >
+                <i class="bi bi-sun"></i>
+              </button>
+              <button
+                title="Use system preferred mode"
+                id="system"
+                class="btn btn-sm btn-default text-secondary"
+              >
+                <i class="bi bi-display"></i>
+              </button>
+            </div>
+          </div>
+          <div class="col-sm-3 g-0">
+            <a
+              class="btn btn-sm btn-default text-primary"
+              href="https://albertoroura.com/building-a-theme-switcher-for-bootstrap/"
+              target="_blank"
+              ><i class="bi bi-question-square"></i
+            ></a>
           </div>
         </div>
-        <div class="col-sm-3 g-0">
-          <a
-            class="btn btn-sm btn-default text-primary"
-            href="https://albertoroura.com/building-a-theme-switcher-for-bootstrap/"
-            target="_blank"
-            ><i class="bi bi-question-square"></i
-          ></a>
+      </div>
+
+      <!-- Main content  -->
+      <div>
+        <h1>Which Corydora species is right for you?</h1>
+        <div class="card my-4">
+          <div class="card-header">
+            <h2>Tank Size to Corydora number</h2>
+            <p>
+              The form below contains three radio buttons. The first option is
+              checked by default, and the last option is disabled:
+            </p>
+          </div>
+
+          <div class="card-body">
+            <form action="/action_page.php">
+              <div class="form-check">
+                <input
+                  type="radio"
+                  class="form-check-input"
+                  id="radio1"
+                  name="optradio"
+                  value="option1"
+                  checked
+                />
+                <label class="form-check-label" for="radio1">Option 1</label>
+              </div>
+              <div class="form-check">
+                <input
+                  type="radio"
+                  class="form-check-input"
+                  id="radio2"
+                  name="optradio"
+                  value="option2"
+                />
+                <label class="form-check-label" for="radio2">Option 2</label>
+              </div>
+              <div class="form-check">
+                <input
+                  type="radio"
+                  class="form-check-input"
+                  id="radio3"
+                  name="optradio"
+                  value="option3"
+                />
+                <label class="form-check-label">Option 3</label>
+              </div>
+              <button
+                type="submit"
+                class="btn btn-primary mt-3"
+                onclick="radioSubmit()"
+              >
+                Submit
+              </button>
+            </form>
+          </div>
         </div>
       </div>
     </div>
-
-    <!-- Main content  -->
-    <div class="container">hi</div>
     <script>
       // Load only the #site-nav element from navbar.html
       $("#nav-placeholder").load("navbar.html #site-nav");
+    </script>
+
+    <script>
+      functio;
     </script>
 
     <!-- Script for theme toggle -->
