@@ -68,66 +68,70 @@
       </div>
 
       <!-- Main content  -->
-      <div>
+      <div class="my-5">
         <h1>Which Corydora species is right for you?</h1>
         <div class="card my-4">
           <div class="card-header">
             <h2>Tank Size to Corydora number</h2>
-            <p>
-              Choose your tank size to learn how many Corydoras are right for
-              you!
-            </p>
           </div>
-
           <div class="card-body">
-            <form action="">
-              <div class="form-check">
-                <input
-                  type="radio"
-                  class="form-check-input"
-                  id="radio1"
-                  name="optradio"
-                  value="option1"
-                />
-                <label class="form-check-label" for="radio1"
-                  >10-20 Gallons</label
-                >
+            <div class="row">
+              <div class="col-sm-6">
+                <h4 class="card-title">
+                  Choose your tank size to learn how many Corydoras are right
+                  for you!
+                </h4>
+                <form class="my-2">
+                  <div class="form-check">
+                    <input
+                      type="radio"
+                      class="form-check-input"
+                      id="radio1"
+                      name="optradio"
+                      value="option1"
+                      onclick="
+                        radioSubmit1();
+                        return true;
+                      "
+                    />
+                    <label class="form-check-label" for="radio1"
+                      >10-20 Gallons</label
+                    >
+                  </div>
+                  <div class="form-check">
+                    <input
+                      type="radio"
+                      class="form-check-input"
+                      id="radio2"
+                      name="optradio"
+                      value="option2"
+                      onclick="
+                        radioSubmit2();
+                        return true;
+                      "
+                    />
+                    <label class="form-check-label" for="radio2"
+                      >30-40 Gallons</label
+                    >
+                  </div>
+                  <div class="form-check">
+                    <input
+                      type="radio"
+                      class="form-check-input"
+                      id="radio3"
+                      name="optradio"
+                      value="option3"
+                      onclick="
+                        radioSubmit3();
+                        return true;
+                      "
+                    />
+                    <label class="form-check-label">50+ Gallons</label>
+                  </div>
+                </form>
+                <p id="corydoraNumber">Choose your tank size above!</p>
               </div>
-              <div class="form-check">
-                <input
-                  type="radio"
-                  class="form-check-input"
-                  id="radio2"
-                  name="optradio"
-                  value="option2"
-                />
-                <label class="form-check-label" for="radio2"
-                  >30-40 Gallons</label
-                >
-              </div>
-              <div class="form-check">
-                <input
-                  type="radio"
-                  class="form-check-input"
-                  id="radio3"
-                  name="optradio"
-                  value="option3"
-                />
-                <label class="form-check-label">50+ Gallons</label>
-              </div>
-              <input
-                type="submit"
-                class="btn btn-primary mt-3"
-                value="Submit"
-                onsubmit="
-                  radioSubmit();
-                  return false;
-                "
-              />
-            </form>
-            <p id="corydoraNumber">
-              Your tank can support 3 large Corydoras or 6 small Corydoras
-            </p>
+            </div>
           </div>
         </div>
       </div>
@@ -138,8 +142,17 @@
     </script>
 
     <script>
-      function radioSubmit() {
-        document.getElementById("corydoraNumber").textContent = "Text Change!";
+      function radioSubmit1() {
+        document.getElementById("corydoraNumber").textContent =
+          "Your tank can support 3 large Corydoras or 6 small Corydoras!";
+      }
+      function radioSubmit2() {
+        document.getElementById("corydoraNumber").textContent =
+          "Your tank can support 6 large Corydoras or 10 small Corydoras!";
+      }
+      function radioSubmit3() {
+        document.getElementById("corydoraNumber").textContent =
+          "Your tank can support 10 or more large or small Corydoras!";
       }
     </script>
 
