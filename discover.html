@@ -134,6 +134,106 @@
             </div>
           </div>
         </div>
+
+        <div class="card">
+          <div class="card-body">
+            section one
+            <form class="my-2">
+              <div class="form-check form-check-inline">
+                <input
+                  type="radio"
+                  class="form-check-input"
+                  id="radio1"
+                  name="optradio"
+                  value="option1"
+                  onclick="
+                    radioToggle1();
+                    return true;
+                  "
+                />
+                <label class="form-check-label" for="radio1">Large</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input
+                  type="radio"
+                  class="form-check-input"
+                  id="radio2"
+                  name="optradio"
+                  value="option2"
+                  onclick="
+                    radioToggle2();
+                    return true;
+                  "
+                />
+                <label class="form-check-label" for="radio2">Small</label>
+              </div>
+            </form>
+          </div>
+          <div class="card-body d-none" id="toggle1">
+            <form class="my-2">
+              <div class="form-check form-check-inline">
+                <input
+                  type="radio"
+                  class="form-check-input"
+                  id="radio1"
+                  name="optradio"
+                  value="option1"
+                  onclick="
+                    colorToggle1();
+                    return true;
+                  "
+                />
+                <label class="form-check-label" for="radio1">Bronze</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input
+                  type="radio"
+                  class="form-check-input"
+                  id="radio2"
+                  name="optradio"
+                  value="option2"
+                  onclick="
+                    colorToggle2();
+                    return true;
+                  "
+                />
+                <label class="form-check-label" for="radio2">Albino</label>
+              </div>
+            </form>
+          </div>
+          <div class="card-body d-none" id="toggle2">
+            <form class="my-2">
+              <div class="form-check form-check-inline">
+                <input
+                  type="radio"
+                  class="form-check-input"
+                  id="radio1"
+                  name="optradio"
+                  value="option1"
+                  onclick="
+                    colorToggle3();
+                    return true;
+                  "
+                />
+                <label class="form-check-label" for="radio1">Peppered</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input
+                  type="radio"
+                  class="form-check-input"
+                  id="radio2"
+                  name="optradio"
+                  value="option2"
+                  onclick="
+                    colorToggle4();
+                    return true;
+                  "
+                />
+                <label class="form-check-label" for="radio2">Panda</label>
+              </div>
+            </form>
+          </div>
+        </div>
       </div>
     </div>
     <script>
@@ -154,6 +254,18 @@
       function radioSubmit3() {
         document.getElementById("corydoraNumber").textContent =
           "Your tank can support 10 or more large or small Corydoras!";
+      }
+    </script>
+
+    <script>
+      function radioToggle1() {
+        const element = document.getElementById("toggle1");
+        element.classList.remove("d-none");
+      }
+
+      function radioToggle2() {
+        const element2 = document.getElementById("toggle2");
+        element2.classList.remove("d-none");
       }
     </script>
 
