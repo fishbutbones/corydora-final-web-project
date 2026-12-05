@@ -134,10 +134,17 @@
             </div>
           </div>
         </div>
+        <!-- End of card 1 -->
 
+        <!-- Corydora Species questionaire -->
         <div class="card">
+          <div class="card-header">
+            <h2>Find out which Corydora species is right for you!</h2>
+          </div>
           <div class="card-body">
-            section one
+            Which Corydora size would you prefer?
+
+            <!-- Radio Form 1 -->
             <form class="my-2">
               <div class="form-check form-check-inline">
                 <input
@@ -169,7 +176,10 @@
               </div>
             </form>
           </div>
+
+          <!-- Answer tree 1 -->
           <div class="card-body d-none" id="toggle1">
+            Which color would you prefer?
             <form class="my-2">
               <div class="form-check form-check-inline">
                 <input
@@ -178,10 +188,7 @@
                   id="radio1"
                   name="optradio"
                   value="option1"
-                  onclick="
-                    colorToggle1();
-                    return true;
-                  "
+                  onclick="answerToggle()"
                 />
                 <label class="form-check-label" for="radio1">Bronze</label>
               </div>
@@ -192,16 +199,16 @@
                   id="radio2"
                   name="optradio"
                   value="option2"
-                  onclick="
-                    colorToggle2();
-                    return true;
-                  "
+                  onclick="answerToggle()"
                 />
                 <label class="form-check-label" for="radio2">Albino</label>
               </div>
             </form>
           </div>
+
+          <!-- Answer tree 2 -->
           <div class="card-body d-none" id="toggle2">
+            Which color would you prefer?
             <form class="my-2">
               <div class="form-check form-check-inline">
                 <input
@@ -210,10 +217,7 @@
                   id="radio1"
                   name="optradio"
                   value="option1"
-                  onclick="
-                    colorToggle3();
-                    return true;
-                  "
+                  onclick="answerToggle()"
                 />
                 <label class="form-check-label" for="radio1">Peppered</label>
               </div>
@@ -224,18 +228,35 @@
                   id="radio2"
                   name="optradio"
                   value="option2"
-                  onclick="
-                    colorToggle4();
-                    return true;
-                  "
+                  onclick="answerToggle()"
                 />
                 <label class="form-check-label" for="radio2">Panda</label>
               </div>
             </form>
           </div>
+
+          <div class="card-body d-none" id="finalAnswer">
+            <button
+              type="button"
+              class="btn btn-success"
+              onclick="
+                submitAnswer();
+                return false;
+              "
+            >
+              See my Answer!
+            </button>
+          </div>
+
+          <div class="card-body d-none" id="corydoraSpecies">
+            <p id="answerText">hi</p>
+            <img id="answerImg" src="images/albinocorydoras.jpg" />
+          </div>
         </div>
+        <!-- End of card 2 -->
       </div>
     </div>
+
     <script>
       // Load only the #site-nav element from navbar.html
       $("#nav-placeholder").load("navbar.html #site-nav");
@@ -258,6 +279,7 @@
     </script>
 
     <script>
+      // Species answer tree toggles
       function radioToggle1() {
         const element = document.getElementById("toggle1");
         element.classList.remove("d-none");
@@ -266,6 +288,12 @@
       function radioToggle2() {
         const element2 = document.getElementById("toggle2");
         element2.classList.remove("d-none");
+      }
+
+      function answerToggle() {
+        const answerbtn = document.getElementById("finalAnswer");
+        answerbtn.classList.remove("d-none");
+        answerbtn.classList.add("d-grid");
       }
     </script>
 
