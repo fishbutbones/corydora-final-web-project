@@ -131,6 +131,21 @@
                 </form>
                 <p id="corydoraNumber">Choose your tank size above!</p>
               </div>
+
+              <div class="col-sm-6">
+                <figure>
+                  <img
+                    id="calcImg"
+                    src="images/10galtank.jpg"
+                    alt="10 Gallon Tank dimensions"
+                    class="img-fluid rounded"
+                    style="max-height: 500px; width: auto"
+                  />
+                  <figcaption class="text-center text-muted" id="calcCaption">
+                    A 10 gallon tank with dimensions.
+                  </figcaption>
+                </figure>
+              </div>
             </div>
           </div>
         </div>
@@ -255,6 +270,8 @@
         </div>
         <!-- End of card 2 -->
       </div>
+
+      <footer>Made by Orion Nguyen 2026</footer>
     </div>
 
     <script>
@@ -267,14 +284,29 @@
       function radioSubmit1() {
         document.getElementById("corydoraNumber").textContent =
           "Your tank can support 3 large Corydoras or 6 small Corydoras!";
+        const img = document.getElementById("calcImg");
+        const figcap = document.getElementById("calcCaption");
+        img.src = "images/10galtank.jpg";
+        img.alt = "10 Gallon Tank dimensions";
+        figcap.textContent = "A 10 gallon tank with dimensions.";
       }
       function radioSubmit2() {
         document.getElementById("corydoraNumber").textContent =
           "Your tank can support 6 large Corydoras or 10 small Corydoras!";
+        const img = document.getElementById("calcImg");
+        const figcap = document.getElementById("calcCaption");
+        img.src = "images/40galtank.jpeg";
+        img.alt = "40 Gallon Tank dimensions";
+        figcap.textContent = "A 40 gallon tank with dimensions.";
       }
       function radioSubmit3() {
         document.getElementById("corydoraNumber").textContent =
           "Your tank can support 10 or more large or small Corydoras!";
+        const img = document.getElementById("calcImg");
+        const figcap = document.getElementById("calcCaption");
+        img.src = "images/50galtank.jpg";
+        img.alt = "50 Gallon Tank dimensions";
+        figcap.textContent = "A 50 gallon tank with dimensions.";
       }
     </script>
 
